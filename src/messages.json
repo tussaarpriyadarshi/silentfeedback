@@ -1,0 +1,17 @@
+[
+    {
+        "title":"Message from User 123",
+        "content":"Hey,how are you doing today",
+        "received":"10minutes ago"
+    },
+    {
+        "title":"Message form Secret Admirer",
+        "content":"I really liked your recent post",
+        "received":"2 hours ago"
+    },
+    {
+        "title":"Message form Mystery Guest",
+        "content":"Do you have any book recommendations",
+        "received":"1 day ago"
+    }
+]
